@@ -1,7 +1,3 @@
--- Exemplos de utilização das stored procedures mais importantes
--- Os ids (1) têm de existir nas tabelas; ajuste-os se for preciso.
--- Execute pela ordem em que estão.
-
 -- Utilizador
 CALL autenticar('ana@empresa.pt', 'palavra-passe');
 CALL registarOcorrencia(1, 1, 'Quase-acidente', CURDATE(), 'Piso escorregadio junto à entrada', 'Piso molhado', 'Sem feridos');
