@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="895" viewBox="0 0 1280 895"><rect width="1280" height="895" fill="#FFFFFF"/><g id="app_1">
+<rect x="0.00" y="0.00" width="1280.00" height="895.00" rx="0.00" fill="rgb(244, 247, 254)"/>
+<g id="side_2">
+<rect x="0.00" y="0.00" width="240.00" height="895.00" rx="0.00" fill="rgb(30, 58, 138)"/>
+<text x="24.00" y="41.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Gestão de</text>
+<text x="24.00" y="62.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Ocorrências</text>
+<g id="role_3">
+<rect x="24.00" y="80.00" width="63.41" height="23.00" rx="11.50" fill="rgb(250, 204, 21)"/>
+<text x="36.00" y="95.63" font-family="Inter, sans-serif" font-size="12" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Gestor</text>
+</g>
+<g id="nv_4">
+<rect x="16.00" y="127.00" width="208.00" height="43.00" rx="8.00" fill="rgb(250, 204, 21)"/>
+<text x="28.00" y="153.53" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Ocorrências</text>
+</g>
+<text x="28.00" y="202.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Medidas</text>
+<text x="28.00" y="251.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Trabalhadores</text>
+<text x="28.00" y="300.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Locais</text>
+<text x="28.00" y="854.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Terminar sessão</text>
+</g>
+<text x="288.00" y="67.13" font-family="Inter, sans-serif" font-size="28" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Ocorrência nº 12</text>
+<text x="288.00" y="92.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(64, 80, 127)">Acidente de trabalho · registada por um utilizador</text>
+<g id="st_5">
+<rect x="1164.42" y="73.00" width="67.58" height="24.00" rx="12.00" fill="rgb(254, 240, 138)"/>
+<text x="1176.42" y="89.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(90, 69, 0)">Aberta</text>
+</g>
+<g id="cd_6">
+<rect x="288.50" y="121.50" width="943.00" height="280.00" rx="11.50" fill="rgb(255, 255, 255)" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<g id="div_7">
+<rect x="313.50" y="146.50" width="893.00" height="76.00" rx="9.50" fill="rgb(254, 249, 195)" stroke="rgb(250, 204, 21)" stroke-width="1"/>
+<text x="330.00" y="172.56" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Local por confirmar.</text>
+<text x="471.72" y="172.56" font-family="Inter, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">O utilizador indicou “Entrada Norte”,</text>
+<text x="330.00" y="189.56" font-family="Inter, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">que não está na lista. Associe um local existente ou crie um</text>
+<text x="330.00" y="206.56" font-family="Inter, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">novo.</text>
+<g id="in_8">
+<rect x="741.19" y="161.50" width="189.00" height="46.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="753.69" y="189.75" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Escolher local…</text>
+<path d="M906.69 182.50 L914.69 182.50 L910.69 187.50 Z" fill="#0F1F4D"/>
+</g>
+<g id="b2_9">
+<rect x="943.69" y="163.50" width="94.44" height="42.00" rx="7.00" fill="rgb(255, 255, 255)" stroke="rgb(30, 58, 138)" stroke-width="2"/>
+<text x="960.69" y="189.56" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Associar</text>
+</g>
+<g id="bt_10">
+<rect x="1051.13" y="162.50" width="138.88" height="44.00" rx="8.00" fill="rgb(250, 204, 21)"/>
+<text x="1067.13" y="189.56" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Criar novo local</text>
+</g>
+</g>
+<text x="313.00" y="251.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Local</text>
+<text x="313.00" y="273.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Entrada Norte</text>
+<g id="st_11">
+<rect x="313.00" y="276.00" width="111.28" height="24.00" rx="12.00" fill="rgb(254, 240, 138)"/>
+<text x="325.00" y="292.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(90, 69, 0)">Por confirmar</text>
+</g>
+<text x="540.50" y="251.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Data</text>
+<text x="540.50" y="273.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">10/12/2026</text>
+<text x="768.00" y="251.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Causas</text>
+<text x="768.00" y="273.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Piso molhado</text>
+<text x="995.50" y="251.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Consequências</text>
+<text x="995.50" y="273.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Queda, sem feridos graves</text>
+<text x="313.00" y="325.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Trabalhadores envolvidos</text>
+<g id="chip_12">
+<rect x="313.00" y="340.50" width="170.91" height="29.00" rx="14.50" fill="rgb(219, 231, 255)"/>
+<text x="327.00" y="360.06" font-family="Inter, sans-serif" font-size="14" font-weight="600" font-style="normal" fill="rgb(30, 58, 138)">Ana Costa · Logística</text>
+</g>
+<g id="chip_13">
+<rect x="491.91" y="340.50" width="164.09" height="29.00" rx="14.50" fill="rgb(219, 231, 255)"/>
+<text x="505.91" y="360.06" font-family="Inter, sans-serif" font-size="14" font-weight="600" font-style="normal" fill="rgb(30, 58, 138)">Rui Pinto · Armazém</text>
+</g>
+<g id="b2_14">
+<rect x="665.00" y="334.00" width="190.17" height="42.00" rx="7.00" fill="rgb(255, 255, 255)" stroke="rgb(30, 58, 138)" stroke-width="2"/>
+<text x="682.00" y="360.06" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">+ Associar trabalhador</text>
+</g>
+</g>
+<g id="cd_15">
+<rect x="288.50" y="426.50" width="527.33" height="322.00" rx="11.50" fill="rgb(255, 255, 255)" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<text x="313.00" y="468.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Medidas desta ocorrência</text>
+<g id="md_16">
+<rect x="313.50" y="488.50" width="477.33" height="111.00" rx="9.50" fill="none" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<text x="330.00" y="519.53" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Sinalizar e secar a zona de passagem</text>
+<g id="st_17">
+<rect x="689.75" y="505.00" width="84.58" height="24.00" rx="12.00" fill="rgb(254, 240, 138)"/>
+<text x="701.75" y="521.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(90, 69, 0)">Pendente</text>
+</g>
+<text x="330.00" y="566.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Corretiva · prazo 12/12/2026</text>
+<g id="b2_18">
+<rect x="627.61" y="540.00" width="145.72" height="42.00" rx="7.00" fill="rgb(255, 255, 255)" stroke="rgb(30, 58, 138)" stroke-width="2"/>
+<text x="644.61" y="566.06" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Atualizar estado</text>
+</g>
+</g>
+<g id="md_19">
+<rect x="313.50" y="612.50" width="477.33" height="111.00" rx="9.50" fill="none" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<text x="330.00" y="643.53" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Reparar a fuga no teto</text>
+<g id="st_20">
+<rect x="691.19" y="629.00" width="83.14" height="24.00" rx="12.00" fill="rgb(219, 231, 255)"/>
+<text x="703.19" y="645.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Em curso</text>
+</g>
+<text x="330.00" y="690.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Preventiva · prazo 20/12/2026</text>
+<g id="b2_21">
+<rect x="627.61" y="664.00" width="145.72" height="42.00" rx="7.00" fill="rgb(255, 255, 255)" stroke="rgb(30, 58, 138)" stroke-width="2"/>
+<text x="644.61" y="690.06" font-family="Inter, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Atualizar estado</text>
+</g>
+</g>
+</g>
+<g id="cd_22">
+<rect x="840.83" y="426.50" width="390.67" height="428.00" rx="11.50" fill="rgb(255, 255, 255)" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<text x="865.33" y="468.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Nova medida</text>
+<text x="865.33" y="501.56" font-family="Inter, sans-serif" font-size="14" font-weight="600" font-style="normal" fill="rgb(15, 31, 77)">Descrição</text>
+<g id="in_23">
+<rect x="865.83" y="511.50" width="340.67" height="82.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="878.33" y="538.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#757575">O que deve ser feito</text>
+</g>
+<text x="865.33" y="627.56" font-family="Inter, sans-serif" font-size="14" font-weight="600" font-style="normal" fill="rgb(15, 31, 77)">Tipo</text>
+<g id="in_24">
+<rect x="865.83" y="637.50" width="340.67" height="46.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="878.33" y="665.75" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Corretiva</text>
+<path d="M1183.00 658.50 L1191.00 658.50 L1187.00 663.50 Z" fill="#0F1F4D"/>
+</g>
+<text x="865.33" y="713.56" font-family="Inter, sans-serif" font-size="14" font-weight="600" font-style="normal" fill="rgb(15, 31, 77)">Prazo</text>
+<g id="in_25">
+<rect x="865.83" y="723.50" width="340.67" height="46.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="878.33" y="751.75" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#757575">dd/mm/aaaa</text>
+</g>
+<g id="bt_26">
+<rect x="865.33" y="786.00" width="341.67" height="44.00" rx="8.00" fill="rgb(250, 204, 21)"/>
+<text x="976.77" y="813.03" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Registar medida</text>
+</g>
+</g>
+</g></svg>

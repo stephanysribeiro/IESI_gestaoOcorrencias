@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><rect width="1280" height="800" fill="#FFFFFF"/><g id="app_1">
+<rect x="0.00" y="0.00" width="1280.00" height="800.00" rx="0.00" fill="rgb(244, 247, 254)"/>
+<g id="side_2">
+<rect x="0.00" y="0.00" width="240.00" height="800.00" rx="0.00" fill="rgb(30, 58, 138)"/>
+<text x="24.00" y="41.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Gestão de</text>
+<text x="24.00" y="62.44" font-family="Inter, sans-serif" font-size="18" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Ocorrências</text>
+<g id="role_3">
+<rect x="24.00" y="80.00" width="80.59" height="23.00" rx="11.50" fill="rgb(250, 204, 21)"/>
+<text x="36.00" y="95.63" font-family="Inter, sans-serif" font-size="12" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">Utilizador</text>
+</g>
+<text x="28.00" y="153.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Registar ocorrência</text>
+<g id="nv_4">
+<rect x="16.00" y="176.00" width="208.00" height="43.00" rx="8.00" fill="rgb(250, 204, 21)"/>
+<text x="28.00" y="202.53" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">As minhas ocorrências</text>
+</g>
+<text x="28.00" y="759.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(255, 255, 255)">Terminar sessão</text>
+</g>
+<text x="288.00" y="67.13" font-family="Inter, sans-serif" font-size="28" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">As minhas ocorrências</text>
+<text x="288.00" y="92.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(64, 80, 127)">Acompanhe o estado de tudo o que registou.</text>
+<g id="bt_5">
+<rect x="1049.73" y="53.00" width="182.27" height="44.00" rx="8.00" fill="rgb(250, 204, 21)"/>
+<text x="1073.73" y="80.03" font-family="Inter, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="rgb(15, 31, 77)">+ Nova ocorrência</text>
+</g>
+<g id="in_6">
+<rect x="288.50" y="121.50" width="731.00" height="46.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="301.00" y="149.75" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#757575">Pesquisar por tipo ou local</text>
+</g>
+<g id="in_7">
+<rect x="1032.50" y="121.50" width="199.00" height="46.00" rx="7.50" fill="rgb(255, 255, 255)" stroke="rgb(140, 163, 216)" stroke-width="1"/>
+<text x="1045.00" y="149.75" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Todos os estados</text>
+<path d="M1208.00 142.50 L1216.00 142.50 L1212.00 147.50 Z" fill="#0F1F4D"/>
+</g>
+<g id="cd_8">
+<rect x="288.50" y="192.50" width="943.00" height="348.00" rx="11.50" fill="rgb(255, 255, 255)" stroke="rgb(214, 224, 245)" stroke-width="1"/>
+<text x="313.00" y="221.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Nº</text>
+<text x="389.00" y="221.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Tipo</text>
+<text x="638.69" y="221.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Local</text>
+<text x="855.00" y="221.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Data</text>
+<text x="981.00" y="221.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(64, 80, 127)">Estado</text>
+<g id="rw_9">
+<line x1="289.00" y1="241.50" x2="1231.00" y2="241.50" stroke="rgb(227, 234, 248)" stroke-width="1"/>
+<text x="313.00" y="282.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">13</text>
+<text x="389.00" y="282.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Quase-acidente</text>
+<text x="638.69" y="272.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Entrada Norte</text>
+<text x="741.28" y="272.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="italic" fill="rgb(15, 31, 77)">(por</text>
+<text x="638.69" y="291.53" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="italic" fill="rgb(15, 31, 77)">confirmar)</text>
+<text x="855.00" y="282.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">10/12/2026</text>
+<g id="st_10">
+<rect x="981.00" y="265.00" width="67.58" height="24.00" rx="12.00" fill="rgb(254, 240, 138)"/>
+<text x="993.00" y="281.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(90, 69, 0)">Aberta</text>
+</g>
+<text x="1117.00" y="282.03" font-family="Inter, sans-serif" font-size="15" font-weight="600" font-style="normal" fill="rgb(29, 78, 216)">Ver</text>
+</g>
+<g id="rw_11">
+<line x1="289.00" y1="312.50" x2="1231.00" y2="312.50" stroke="rgb(227, 234, 248)" stroke-width="1"/>
+<text x="313.00" y="346.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">12</text>
+<text x="389.00" y="346.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Acidente de trabalho</text>
+<text x="638.69" y="346.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Armazém Central</text>
+<text x="855.00" y="346.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">10/12/2026</text>
+<g id="st_12">
+<rect x="981.00" y="329.00" width="67.58" height="24.00" rx="12.00" fill="rgb(254, 240, 138)"/>
+<text x="993.00" y="345.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(90, 69, 0)">Aberta</text>
+</g>
+<text x="1117.00" y="346.03" font-family="Inter, sans-serif" font-size="15" font-weight="600" font-style="normal" fill="rgb(29, 78, 216)">Ver</text>
+</g>
+<g id="rw_13">
+<line x1="289.00" y1="369.50" x2="1231.00" y2="369.50" stroke="rgb(227, 234, 248)" stroke-width="1"/>
+<text x="313.00" y="403.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">11</text>
+<text x="389.00" y="403.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Avaria de equipamento</text>
+<text x="638.69" y="403.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Linha de Produção 2</text>
+<text x="855.00" y="403.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">05/12/2026</text>
+<g id="st_14">
+<rect x="981.00" y="386.00" width="92.11" height="24.00" rx="12.00" fill="rgb(219, 231, 255)"/>
+<text x="993.00" y="402.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(30, 58, 138)">Em análise</text>
+</g>
+<text x="1117.00" y="403.03" font-family="Inter, sans-serif" font-size="15" font-weight="600" font-style="normal" fill="rgb(29, 78, 216)">Ver</text>
+</g>
+<g id="rw_15">
+<line x1="289.00" y1="426.50" x2="1231.00" y2="426.50" stroke="rgb(227, 234, 248)" stroke-width="1"/>
+<text x="313.00" y="460.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">9</text>
+<text x="389.00" y="460.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Quase-acidente</text>
+<text x="638.69" y="460.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Escritórios – Piso 1</text>
+<text x="855.00" y="460.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">28/11/2026</text>
+<g id="st_16">
+<rect x="981.00" y="443.00" width="86.09" height="24.00" rx="12.00" fill="rgb(30, 58, 138)"/>
+<text x="993.00" y="459.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Resolvida</text>
+</g>
+<text x="1117.00" y="460.03" font-family="Inter, sans-serif" font-size="15" font-weight="600" font-style="normal" fill="rgb(29, 78, 216)">Ver</text>
+</g>
+<g id="rw_17">
+<line x1="289.00" y1="483.50" x2="1231.00" y2="483.50" stroke="rgb(227, 234, 248)" stroke-width="1"/>
+<text x="313.00" y="517.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">7</text>
+<text x="389.00" y="517.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Avaria de equipamento</text>
+<text x="638.69" y="517.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">Armazém Central</text>
+<text x="855.00" y="517.03" font-family="Inter, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="rgb(15, 31, 77)">15/11/2026</text>
+<g id="st_18">
+<rect x="981.00" y="500.00" width="86.09" height="24.00" rx="12.00" fill="rgb(30, 58, 138)"/>
+<text x="993.00" y="516.59" font-family="Inter, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="rgb(255, 255, 255)">Resolvida</text>
+</g>
+<text x="1117.00" y="517.03" font-family="Inter, sans-serif" font-size="15" font-weight="600" font-style="normal" fill="rgb(29, 78, 216)">Ver</text>
+</g>
+</g>
+</g></svg>
