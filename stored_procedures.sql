@@ -2,7 +2,6 @@
 -- Stored procedures - Gestão de Ocorrências (MariaDB)
 -- Apenas os métodos que constam do diagrama de classes.
 -- ============================================================
--- USE nome_da_base_de_dados;
 
 DELIMITER $$
 
